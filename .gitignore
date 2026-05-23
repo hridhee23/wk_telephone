@@ -1,0 +1,12 @@
+# Audio files (add your own locally)
+audio/*.mp3
+audio/*.wav
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
